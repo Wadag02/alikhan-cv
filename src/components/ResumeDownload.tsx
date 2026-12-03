@@ -70,7 +70,7 @@ export function ResumeItem({
           {lang === "RU"
             ? "Алихан Науанов"
             : lang === "KZ"
-              ? "Әлихан Науанов"
+              ? "Алихан Науанов"
               : "Alikhan Nauanov"}
         </h3>
         <p id="resume-description">

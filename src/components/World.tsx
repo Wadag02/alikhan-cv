@@ -283,7 +283,7 @@ export function World({
                 )}
               </span>
               <h1>
-                {t("Alikhan", "Алихан", "Әлихан")}
+                {t("Alikhan", "Алихан", "Алихан")}
                 <br />
                 <span>{t("Nauanov", "Науанов", "Науанов")}</span>
               </h1>
@@ -315,9 +315,6 @@ export function World({
               </div>
             </div>
             <div className="portrait-area">
-              <div className="portrait-label">
-                {t("PROFILE", "ПРОФИЛЬ", "ПРОФИЛЬ")}
-              </div>
               <div className="portrait-frame">
                 <Image
                   src="/images/profile.webp"
@@ -326,10 +323,6 @@ export function World({
                   height={440}
                   priority
                 />
-              </div>
-              <div className="portrait-base">
-                <PixelIcon name="gem" />
-                <span>Loyalty Before Royalty</span>
               </div>
             </div>
           </div>
@@ -773,16 +766,9 @@ export function World({
               <a href={profile.github}>GitHub</a>
               <a href="#home">{t("Back to top", "В начало", "Басына")}</a>
             </div>
-            <p className="privacy-note">
-              {t(
-                "Only anonymous aggregate CV download request counts are collected.",
-                "Учитывается только общее анонимное число запросов на скачивание CV.",
-                "Тек түйіндемені жүктеу сұрауларының жалпы анонимді саны есептеледі.",
-              )}
-            </p>
+
             <footer>
               <span>ALIKHAN NAUANOV</span>
-              <p>Loyalty Before Royalty</p>
               <span>Next.js · TypeScript</span>
             </footer>
           </div>

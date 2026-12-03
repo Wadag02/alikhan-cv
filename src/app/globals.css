@@ -2429,3 +2429,75 @@ html[lang="kk"] .recipe {
     grid-column: auto;
   }
 }
+
+/* Square portrait viewport: source 667x1000, crop x=5,y=20,w=620,h=620.
+   The head spans y=63..600 and is centered without altering the photograph. */
+.portrait-area {
+  padding-top: 0;
+  max-width: 350px;
+}
+.portrait-frame {
+  aspect-ratio: 1;
+  overflow: hidden;
+}
+.portrait-frame img {
+  position: absolute;
+  left: -0.80645%;
+  top: -3.2258%;
+  width: 107.58065%;
+  max-width: none;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: initial;
+  filter: saturate(0.9);
+}
+.hero-intro {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 22px;
+}
+.hero-intro .availability,
+.hero-intro .eyebrow,
+.hero-intro h1,
+.hero-intro .hero-role,
+.hero-intro .hero-description,
+.hero-intro .hero-location {
+  margin: 0;
+}
+.hero-intro .eyebrow {
+  line-height: 1.5;
+}
+.hero-intro h1 {
+  line-height: 1.12;
+}
+.hero-description {
+  text-wrap: pretty;
+}
+.about-grid p:first-child {
+  margin-top: 0;
+}
+.knowledge-grid h3 {
+  min-height: 3.6em;
+  margin-top: 0;
+}
+.knowledge-grid p {
+  margin-top: 12px;
+}
+.stronghold footer {
+  margin-top: 48px;
+}
+@media (max-width: 760px) {
+  .portrait-area {
+    max-width: 290px;
+  }
+  .hero-intro {
+    gap: 18px;
+  }
+  .hero-content {
+    gap: 36px;
+  }
+  .knowledge-grid h3 {
+    min-height: 0;
+  }
+}
