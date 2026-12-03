@@ -5,9 +5,11 @@ import type { Project } from "@/content/projects";
 import { PixelIcon } from "./PixelIcon";
 export function ProjectGrid({
   projects,
+  lang = "EN",
   onDiscover,
 }: {
   projects: Project[];
+  lang?: "EN" | "RU" | "KZ";
   onDiscover?: (name: string) => void;
 }) {
   const [filter, setFilter] = useState("All");
@@ -23,11 +25,31 @@ export function ProjectGrid({
           "Product",
         ].map((f) => (
           <button
-            key={f}
+            key={
+              lang === "EN"
+                ? f
+                : (
+                    {
+                      All: lang === "RU" ? "Все" : "Барлығы",
+                      Hackathons: lang === "RU" ? "Хакатоны" : "Хакатондар",
+                      University: lang === "RU" ? "Учебные" : "Оқу",
+                      Product: lang === "RU" ? "Продукт" : "Өнім",
+                    } as Record<string, string>
+                  )[f] || f
+            }
             aria-pressed={filter === f}
             onClick={() => setFilter(f)}
           >
-            {f}
+            {lang === "EN"
+              ? f
+              : (
+                  {
+                    All: lang === "RU" ? "Все" : "Барлығы",
+                    Hackathons: lang === "RU" ? "Хакатоны" : "Хакатондар",
+                    University: lang === "RU" ? "Учебные" : "Оқу",
+                    Product: lang === "RU" ? "Продукт" : "Өнім",
+                  } as Record<string, string>
+                )[f] || f}
           </button>
         ))}
       </div>
@@ -69,7 +91,12 @@ export function ProjectGrid({
                   ))}
                 </div>
                 <span className="text-link">
-                  Explore project <span aria-hidden="true">+</span>
+                  {lang === "RU"
+                    ? "Подробнее"
+                    : lang === "KZ"
+                      ? "Толығырақ"
+                      : "View project"}{" "}
+                  <span aria-hidden="true">+</span>
                 </span>
               </div>
             </Link>

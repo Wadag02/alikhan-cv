@@ -2061,3 +2061,371 @@ th {
 .world-hud {
   overflow-anchor: none;
 }
+
+/* Resume revision: coherent typography, fixed XP cells and terrain transitions. */
+.xp {
+  width: 100%;
+  min-width: 0;
+  height: 9px;
+  grid-column: 1;
+}
+.xp > div {
+  width: 100%;
+  transform: none !important;
+  background: repeating-linear-gradient(
+    90deg,
+    #a4db65 0 17px,
+    transparent 17px 20px
+  );
+}
+.portrait-frame img {
+  object-fit: contain;
+  height: auto;
+  aspect-ratio: 4/5;
+  object-position: 50% 50%;
+  background: #ecefed;
+}
+.portrait-frame {
+  overflow: hidden;
+}
+.portrait-base {
+  justify-content: center;
+  text-align: center;
+}
+.portrait-base br {
+  display: none;
+}
+.hero-content {
+  align-items: center;
+}
+.hero-description {
+  max-width: 520px;
+}
+.about-grid {
+  grid-template-columns: 1fr 1.1fr;
+  align-items: start;
+  gap: 64px;
+}
+.about-grid h2 {
+  font-size: clamp(1.8rem, 3vw, 2.8rem);
+  line-height: 1.35;
+}
+.eyebrow {
+  font-size: 12px;
+  line-height: 1.8;
+}
+.stats strong {
+  font-size: clamp(1.35rem, 2.5vw, 2rem);
+}
+.stats span {
+  font-size: 14px;
+}
+.education:before {
+  display: none;
+}
+.projects:before {
+  opacity: 0.025;
+}
+.chapter {
+  padding: 80px 0;
+}
+.section-heading {
+  margin-bottom: 36px;
+}
+.section-heading h2 {
+  font-size: clamp(1.8rem, 3.3vw, 2.9rem);
+}
+.chapter p {
+  max-width: 75ch;
+}
+.chapter:after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 32px;
+  background: linear-gradient(135deg, transparent 75%, #0000000a 75%) 0 0/32px
+    32px;
+  pointer-events: none;
+}
+.skill-card,
+.project-card,
+.university {
+  border-width: 3px;
+  box-shadow:
+    5px 5px #101d1d,
+    inset 2px 2px #ffffff0c;
+}
+.recipe {
+  gap: 12px;
+}
+.workflow-quote {
+  display: none;
+}
+.interest-grid p {
+  font-size: 1rem;
+}
+.hero-bottom > span {
+  visibility: hidden;
+}
+@media (max-width: 760px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .chapter {
+    padding: 56px 0;
+  }
+  .portrait-frame img {
+    height: auto;
+  }
+  .stats span {
+    font-size: 13px;
+  }
+  .eyebrow {
+    font-size: 10px;
+  }
+}
+
+.language-switch {
+  display: flex;
+  gap: 4px;
+  flex-shrink: 0;
+}
+.language-switch button {
+  padding: 8px 7px;
+  font: 12px var(--pixel);
+  border: 1px solid transparent;
+  color: #34573d;
+  background: transparent;
+}
+.language-switch button[aria-pressed="true"] {
+  background: #244932;
+  color: #e3efcf;
+  border: 1px solid #577751;
+}
+.knowledge-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-top: 38px;
+}
+.knowledge-grid article {
+  padding: 26px;
+  background: #1c3028;
+  border: 3px solid #728468;
+  box-shadow: 5px 5px #14251f;
+}
+.knowledge-grid svg {
+  color: #bdd88e;
+  margin-bottom: 22px;
+}
+.knowledge-grid p {
+  font-size: 0.95rem;
+}
+.experience-row {
+  display: flex;
+  gap: 28px;
+  padding: 30px;
+  margin-top: 48px;
+  background: #213b2d;
+  border-left: 6px solid #a8ca7b;
+}
+.experience-row > svg {
+  color: #b8d58b;
+  width: 38px;
+  height: 38px;
+}
+.experience-row p {
+  margin-bottom: 0;
+}
+.header nav {
+  gap: 16px;
+}
+.header {
+  gap: 18px;
+  padding-inline: 28px;
+}
+.header nav a {
+  font-size: 10px;
+}
+.hero .eyebrow {
+  color: #3b6340;
+}
+.portrait-frame img {
+  aspect-ratio: 4/5;
+  object-fit: cover;
+  object-position: 50% 30%;
+}
+.portrait-frame {
+  width: 100%;
+}
+.portrait-base span {
+  font-size: 14px;
+}
+.about-grid h2 {
+  letter-spacing: -0.025em;
+}
+.stats {
+  gap: 15px;
+}
+.stats > div {
+  padding-inline: 15px;
+}
+html[lang="ru"] h1,
+html[lang="kk"] h1 {
+  font-family: Arial, sans-serif;
+  font-weight: 800;
+}
+html[lang="ru"] h2,
+html[lang="kk"] h2 {
+  font-family: Arial, sans-serif;
+  font-weight: 750;
+  letter-spacing: -0.03em;
+}
+html[lang="ru"] .eyebrow,
+html[lang="kk"] .eyebrow,
+html[lang="ru"] .header nav a,
+html[lang="kk"] .header nav a {
+  font-family: Arial, sans-serif;
+  font-weight: bold;
+  letter-spacing: 0.06em;
+}
+.project-card.featured {
+  grid-column: span 1;
+  display: block;
+}
+.project-card.featured .project-art {
+  height: 190px;
+  min-height: 0;
+}
+.project-grid {
+  align-items: stretch;
+}
+.project-copy {
+  display: flex;
+  flex-direction: column;
+  height: calc(100% - 190px);
+}
+.project-copy .text-link {
+  margin-top: auto;
+  padding-top: 22px;
+}
+.hero {
+  min-height: 650px;
+}
+.hero-bottom {
+  margin-top: 40px;
+}
+.world-hud {
+  grid-template-columns: minmax(0, 1fr) 120px;
+}
+.hud-label {
+  min-width: 0;
+}
+.stronghold h2 {
+  max-width: 900px;
+  margin-inline: auto;
+}
+@media (max-width: 1000px) {
+  .header nav {
+    gap: 9px;
+  }
+  .header nav a {
+    font-size: 9px;
+  }
+  .brand-caption {
+    display: none;
+  }
+  .knowledge-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 760px) {
+  .header {
+    padding-inline: 16px;
+    gap: 8px;
+  }
+  .brand {
+    font-size: 12px;
+    gap: 8px;
+  }
+  .brand-block {
+    width: 23px;
+    height: 23px;
+  }
+  .language-switch button {
+    padding: 8px 5px;
+    font-size: 10px;
+  }
+  .menu-toggle {
+    margin-left: auto;
+  }
+  .knowledge-grid {
+    grid-template-columns: 1fr;
+  }
+  .experience-row {
+    padding: 22px;
+    gap: 15px;
+  }
+  .experience-row > svg {
+    width: 25px;
+    height: 25px;
+  }
+  .header nav a {
+    font-size: 14px;
+  }
+  .hero h1 {
+    font-size: clamp(2.8rem, 11vw, 4rem);
+  }
+  .world-hud {
+    grid-template-columns: minmax(0, 1fr) 75px;
+  }
+  .portrait-area {
+    max-width: 270px;
+  }
+  .hero-content {
+    gap: 26px;
+  }
+  .hero-bottom {
+    margin-top: 30px;
+  }
+  .stats {
+    gap: 26px 4px;
+  }
+  .stats strong {
+    font-size: 1.3rem;
+  }
+}
+
+html[lang="ru"] .stats strong,
+html[lang="kk"] .stats strong,
+html[lang="ru"] h3,
+html[lang="kk"] h3,
+html[lang="ru"] .recipe,
+html[lang="kk"] .recipe {
+  font-family: Arial, sans-serif;
+  letter-spacing: normal;
+}
+.portrait-frame img {
+  object-position: 45% 30%;
+}
+.knowledge-grid article {
+  display: flex;
+  flex-direction: column;
+}
+.knowledge-grid h3 {
+  min-height: 2.8em;
+}
+.knowledge-grid p {
+  margin-bottom: 0;
+}
+.project-grid .project-card:last-child:nth-child(3n + 1) {
+  grid-column: 2;
+}
+@media (max-width: 1000px) {
+  .project-grid .project-card:last-child:nth-child(3n + 1) {
+    grid-column: auto;
+  }
+}

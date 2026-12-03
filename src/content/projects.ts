@@ -72,7 +72,7 @@ const projects: Project[] = [
   },
   {
     slug: "household-classification",
-    title: "Small objects. Real learning.",
+    title: "Household image classification",
     subtitle: "Household image classification",
     description:
       "420 original photographs. Three everyday categories. An experiment in generalizing to unseen objects.",
@@ -104,7 +104,7 @@ const projects: Project[] = [
   {
     slug: "tysu",
     title: "TYSU",
-    subtitle: "A clearer path to university",
+    subtitle: "University admission guidance",
     description:
       "An EdTech initiative exploring digital guidance for the university admission journey in Kazakhstan.",
     category: ["Product"],
@@ -127,7 +127,7 @@ const projects: Project[] = [
   {
     slug: "fashion-mnist",
     title: "FashionMNIST lab",
-    subtitle: "Seven experiments, one question",
+    subtitle: "CNN and MLP comparison",
     description:
       "Comparing architectures, optimizers, learning rates and batch sizes in a neural network study.",
     category: ["AI / ML", "University"],
@@ -154,7 +154,7 @@ const projects: Project[] = [
   },
   {
     slug: "aws-labs",
-    title: "Cloud building blocks",
+    title: "AWS laboratories",
     subtitle: "AWS engineering laboratories",
     description:
       "Practical coursework in infrastructure, access management, storage, databases and scaling.",

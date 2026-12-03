@@ -91,7 +91,7 @@ test("CV browser download and endpoint semantics, fail-open without Redis", asyn
   await page.goto("/");
   const downloadPromise = page.waitForEvent("download");
   await page
-    .locator("#home")
+    .locator("#contact")
     .getByRole("button", { name: "Download CV" })
     .click();
   const download = await downloadPromise;

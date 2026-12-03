@@ -7,7 +7,7 @@ export const profile = {
   location: "Astana, Kazakhstan",
   university: "Astana IT University",
   intro:
-    "I'm a third-year Software Engineering student exploring backend development, artificial intelligence, and modern product engineering. I like turning unfamiliar problems into things that actually work.",
+    "I'm a final-year Software Engineering student exploring backend development, artificial intelligence, and modern product engineering. I like turning unfamiliar problems into things that actually work.",
   about:
     "I deliberately explore different areas of technology, from backend systems to computer vision and cloud infrastructure. University projects give me a foundation; hackathons push me to put it into practice. My goal is to become a versatile engineer who learns quickly and contributes thoughtfully.",
   languages: [
@@ -17,8 +17,8 @@ export const profile = {
     "Spanish · A1, learning",
   ],
   highlights: [
-    { value: "10+", label: "Hackathons in autumn 2026" },
-    { value: "1st", label: "IEEE Hackathon 2026" },
+    { value: "15+", label: "Hackathons participated in" },
+    { value: "1st place", label: "Won IEEE Hackathon 2026" },
     { value: "1+ year", label: "AI-assisted development" },
   ],
   tools: ["Codex", "Claude Code", "Claude", "ChatGPT", "Gemini", "DeepSeek"],
@@ -145,3 +145,4 @@ export const education = {
     "Information security",
   ],
 };
+

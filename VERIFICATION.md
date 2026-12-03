@@ -42,3 +42,6 @@ FoodRecon, Abitur and private team repositories were not republished. TwinTurbo.
 ## Runtime verification
 
 See `TEST_RESULTS.md` for actual executed checks. Live Upstash credentials have not been provided. Local REST-double checks cannot prove production Redis connectivity or durability. No Lighthouse score is claimed. Deployment status is documented separately after the hosting step.
+
+## Content revision
+Owner confirmed 15+ hackathons (no unsupported date range), final-year AITU Software Engineering and industrial practice at the Apparatus of the Senate of Parliament of Kazakhstan. Practice report supplied locally records 8–30 June 2026. Guessed repository-to-event mappings remain excluded.

@@ -5,10 +5,12 @@ export function ResumeDownload({
   source = "direct",
   label = "Download CV",
   className = "",
+  busyLabel = "Preparing PDF…",
 }: {
   source?: string;
   label?: string;
   className?: string;
+  busyLabel?: string;
 }) {
   const [busy, setBusy] = useState(false);
   const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
@@ -26,18 +28,20 @@ export function ResumeDownload({
       <input type="hidden" name="source" value={source} />
       <button className="button primary" type="submit" disabled={busy}>
         <PixelIcon name="sword" />
-        {busy ? "Preparing PDF…" : label}
+        {busy ? busyLabel : label}
       </button>
     </form>
   );
 }
 export function ResumeItem({
+  lang = "EN",
   source = "portfolio_final",
   variant = "sword",
   simulate = false,
   onSimulate,
 }: {
   source?: string;
+  lang?: "EN" | "RU" | "KZ";
   variant?: "sword" | "book";
   simulate?: boolean;
   onSimulate?: () => void;
@@ -51,23 +55,55 @@ export function ResumeItem({
       >
         <PixelIcon name={variant} />
         <span className="item-tooltip">
-          Education · Projects · Technical Skills · Achievements
+          {lang === "RU"
+            ? "Образование · Проекты · Навыки · Достижения"
+            : lang === "KZ"
+              ? "Білім · Жобалар · Дағдылар · Жетістіктер"
+              : "Education · Projects · Skills · Achievements"}
         </span>
       </div>
       <div>
-        <span className="eyebrow">READY FOR THE NEXT CHALLENGE</span>
-        <h3>Alikhan Nauanov — Resume</h3>
+        <span className="eyebrow">
+          {lang === "RU" ? "РЕЗЮМЕ" : lang === "KZ" ? "ТҮЙІНДЕМЕ" : "RESUME"}
+        </span>
+        <h3>
+          {lang === "RU"
+            ? "Алихан Науанов"
+            : lang === "KZ"
+              ? "Әлихан Науанов"
+              : "Alikhan Nauanov"}
+        </h3>
         <p id="resume-description">
-          Software Engineering Student | Backend & AI
+          {lang === "RU"
+            ? "Студент последнего курса · Программная инженерия"
+            : lang === "KZ"
+              ? "Соңғы курс студенті · Бағдарламалық инженерия"
+              : "Final-year Software Engineering student"}
         </p>
-        <span className="meta">PDF document · Take the next step.</span>
+        <span className="meta">PDF · CV</span>
       </div>
       {simulate ? (
         <button className="button primary" onClick={onSimulate}>
           Simulate download
         </button>
       ) : (
-        <ResumeDownload source={source} />
+        <ResumeDownload
+          busyLabel={
+            lang === "RU"
+              ? "Подготовка PDF…"
+              : lang === "KZ"
+                ? "PDF дайындалуда…"
+                : "Preparing PDF…"
+          }
+          source={source}
+          label={
+            lang === "RU"
+              ? "Скачать CV"
+              : lang === "KZ"
+                ? "CV жүктеу"
+                : "Download CV"
+          }
+        />
       )}
     </div>
   );

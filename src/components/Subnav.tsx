@@ -1,10 +1,17 @@
+"use client";
 import Link from "next/link";
-import { ResumeDownload } from "./ResumeDownload";
-export function Subnav({ source = "portfolio_projects" }: { source?: string }) {
+import { useLanguage } from "./useLanguage";
+export function Subnav({ source: _source }: { source?: string }) {
+  const { t } = useLanguage();
+  void _source;
   return (
     <div className="subnav">
-      <Link href="/">MY WORLD · BACK TO SPAWN</Link>
-      <ResumeDownload source={source} />
+      <Link href="/">
+        {t("MY WORLD · HOME", "MY WORLD · ГЛАВНАЯ", "MY WORLD · БАСТЫ БЕТ")}
+      </Link>
+      <Link href="/#contact">
+        {t("Contact & resume", "Контакты и резюме", "Байланыс және түйіндеме")}
+      </Link>
     </div>
   );
 }
